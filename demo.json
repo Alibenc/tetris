@@ -1,0 +1,249 @@
+{
+  "start": "intro",
+  "nodes": {
+    "intro": {
+      "speaker": "Ур",
+      "text": "Хай игрок. И иди лесом. Пожалуйста... Я устал от ваших игр. Хотя почём знать, может и нет раз я все ещё здесь.",
+      "background": "hero_room",
+      "character": "hero",
+      "next": "question"
+    },
+    "question": {
+      "speaker": "Ур",
+      "text": "....Эм. Хочешь я тебе объясню что-да как? В комнате?",
+      "background": "hero_room",
+      "character": "hero",
+      "choices": [
+        {
+          "text": " согласие.",
+          "next": "ending_a"
+        },
+        {
+          "text": " отказаться",
+          "next": "ending_b"
+        }
+      ]
+    },
+    "ending_a": {
+      "speaker": "Ур",
+      "text": "обойдешься изучай все сам.",
+      "background": "hero_room",
+      "character": "hero",
+      "next": "room 1.1"
+    },
+    "ending_b": {
+      "speaker": "Ур",
+      "text": "ок разбирайся сам.",
+      "background": "hero_room",
+      "character": "hero",
+      "next": "room 1.1"
+    },
+    "room 1.1": {
+      "speaker": "Ур",
+      "text": "...",
+      "background": "hero_room",
+      "character": "hero",
+      "choices": [
+        {
+          "text": "Блокнот",
+          "next": "notebook"
+        },
+        {
+          "text": "Сумка",
+          "next": "bag"
+        },
+        {
+          "text": "Кровать",
+          "next": "bed"
+        },
+        {
+          "text": "Тумбочка",
+          "next": "nightstand"
+        },
+        {
+          "text": "Шкаф",
+          "next": "closet"
+        },
+        {
+          "text": "Окно",
+          "next": "window"
+        },
+        {
+          "text": "Выход",
+          "next": "top-top"
+        }
+      ]
+    },
+    "notebook": {
+      "speaker": "Система",
+      "text": "Блокнот. Занимает 1 ячейку в инвентаре.",
+      "background": "hero_room",
+      "character": "hero",
+      "next": "notebook.1"
+    },
+    "notebook.1": {
+      "speaker": "Ур",
+      "text": "это мой блокнот. Он помогает мне общаться с людьми.",
+      "background": "hero_room",
+      "character": "hero",
+      "choices": [
+        {
+          "text": "согласие.",
+          "next": "notebook.Z"
+        },
+        {
+          "text": "отказаться",
+          "next": "notebook.Y"
+        }
+      ]
+    },
+    "notebook.Z": {
+      "speaker": "система",
+      "text": "\"Вы получили блокнот\"",
+      "background": "hero_room",
+      "character": "hero",
+      "next": "notebook.Z.1"
+    },
+    "notebook.Z.1": {
+      "speaker": "Ур",
+      "text": "круто теперь я смогу нормально общаться с людьми.",
+      "background": "hero_room",
+      "character": "hero",
+      "next": "room 1.1"
+    },
+    "notebook.Y": {
+      "speaker": "Ур",
+      "text": "ну ок... Буду доставать тебя и дальше своими мыслями. Дурак. Хотя меньше таскать. Ну лады.",
+      "background": "hero_room",
+      "character": "hero",
+      "next": "room 1.1"
+    },
+    "bag": {
+      "speaker": "Ур",
+      "text": "это мой блокнот. Он помогает мне общаться с людьми.",
+      "background": "hero_room",
+      "character": "hero",
+      "choices": [
+        {
+          "text": "Посмотреть что уже есть в сумке",
+          "next": "bag.P"
+        },
+        {
+          "text": "согласие.",
+          "next": "bag.X"
+        },
+        {
+          "text": "отказаться",
+          "next": "bag.U"
+        }
+      ]
+    },
+    "bag.X": {
+      "speaker": "Ур",
+      "text": "оо все хорошо. Будет удобно",
+      "background": "hero_room",
+      "character": "hero",
+      "next": "bag.X.1"
+    },
+    "bag.X.1": {
+      "speaker": "Система",
+      "text": "+8 места общее место 10",
+      "background": "hero_room",
+      "character": "hero",
+      "next": "room 1.1"
+    },
+    "bag.U": {
+      "speaker": "Ур",
+      "text": ":ок если предмет какой в карман суну. А если что-то что не поместится в карман, я этот предмет выкину и не буду поднимать понял меня?",
+      "background": "hero_room",
+      "character": "hero",
+      "next": "bag.U.1"
+    },
+    "bag.U.1": {
+      "speaker": "Система",
+      "text": " у вас осталось 2 места.",
+      "background": "hero_room",
+      "character": "hero",
+      "next": "room 1.1"
+    },
+    "bag.P": {
+      "speaker": "Ур",
+      "text": "эй. Я в твою сумку не лезу и ты в мою не лезь..",
+      "background": "hero_room",
+      "character": "hero",
+      "next": "bag"
+    },
+    "nightstand": {
+      "speaker": "Ур",
+      "text": "ну это тумбочка. Тут по идеи должны быть часы, но я их выкинул.",
+      "background": "hero_room",
+      "character": "hero",
+      "next": "nightstand.1"
+    },
+    "nightstand.1": {
+      "speaker": "Система",
+      "text": "посмотреть, что там?",
+      "background": "hero_room",
+      "character": "hero",
+      "choices": [
+        {
+          "text": " согласие.",
+          "next": "nightstand_a"
+        },
+        {
+          "text": " отказаться",
+          "next": "nightstand_b"
+        }
+      ]
+    },
+    "nightstand_a": {
+      "speaker": "Ур",
+      "text": "эм.... Ладно?",
+      "background": "hero_room",
+      "character": "hero",
+      "next": "nightstand_a.1"
+    },
+    "bed": {
+      "speaker": "система",
+      "text": "Вы легли сппать",
+      "background": "hero_room",
+      "character": "hero",
+      "next": "room 1.1"
+    },
+    "closet": {
+      "speaker": "Система",
+      "text": "Шкаф пока недоступен.",
+      "background": "hero_room",
+      "character": "hero",
+      "next": "room 1.1"
+    },
+    "window": {
+      "speaker": "Система",
+      "text": "Осмотр окна пока недоступен.",
+      "background": "hero_room",
+      "character": "hero",
+      "next": "room 1.1"
+    },
+    "top-top": {
+      "speaker": "Система",
+      "text": "Выход пока недоступен.",
+      "background": "hero_room",
+      "character": "hero",
+      "next": "room 1.1"
+    },
+    "nightstand_b": {
+      "speaker": "Система",
+      "text": "Вы решили не осматривать тумбочку.",
+      "background": "hero_room",
+      "character": "hero",
+      "next": "room 1.1"
+    },
+    "nightstand_a.1": {
+      "speaker": "Система",
+      "text": "Осмотр тумбочки пока не реализован.",
+      "background": "hero_room",
+      "character": "hero",
+      "next": "room 1.1"
+    }
+  }
+}
